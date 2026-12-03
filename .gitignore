@@ -23,3 +23,7 @@
 
 # Go workspace file
 go.work
+
+# Zig build output
+.zig-cache/
+zig-out/
